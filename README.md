@@ -96,4 +96,4 @@ Evaluation: Accuracy · Precision · Recall · F1-score · Confusion Matrix
 
 Afrah R
 
-B.Tech Computer Science and Business Systems  
+B.Tech Computer Science and Business Systems student
