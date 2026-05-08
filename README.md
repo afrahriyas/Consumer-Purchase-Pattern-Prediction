@@ -92,5 +92,8 @@ Evaluation: Accuracy · Precision · Recall · F1-score · Confusion Matrix
 
 
 
+🙋‍♀️ Author
+
 Afrah R
+
 B.Tech Computer Science and Business Systems  
